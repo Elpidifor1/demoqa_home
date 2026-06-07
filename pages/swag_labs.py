@@ -6,7 +6,7 @@ from pages.base_page import BasePage
 #создаем класс конкретной страницы
 class SwagLabs(BasePage):
     #класс пока не имеет атрибутов, конструктор не требуется
-#создаем метод exist_icon: он вызывает метод find_elements родительского класса и передает в него наш локатор locator='#app > header > a'
+#создаем метод exist_icon: он вызывает метод find_elements родительского класса и передает в него наш локатор
     def exist_icon(self,locator):
         try:
             self.find_element(locator=locator)
